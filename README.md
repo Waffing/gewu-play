@@ -6,6 +6,8 @@
 
 ![标题画面](images/01-title.jpg)
 
+![十二名角色](images/13-roster.jpg)
+
 | 组合技 | 大必杀 | 手机 |
 |---|---|---|
 | ![组合技](images/04-technique.jpg) | ![大必杀](images/06-great-special.jpg) | ![手机](images/12-phone.jpg) |
